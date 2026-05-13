@@ -1,536 +1,255 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<!--
-
-Design by Free CSS Templates
-http://www.freecsstemplates.org
-Released for free under a Creative Commons Attribution 2.5 License
-
-Name       : Curiously Green
-Version    : 1.0
-Released   : 20080425
-
--->
-<html xmlns="http://www.w3.org/1999/xhtml">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta http-equiv="content-type" content="text/html; charset=utf-8" />
-<meta name="description" content="Talks of Andreas Damianou, Sheffield Institute for 
-Translational Neuroscience" />
-<meta name="keywords" content="Andreas, Damianou, SITraN, Sheffield Institute for 
-Translational Neuroscience, Sheffield, Machine Learning, talks, Lawrence" />
-<meta name="revisit-after" content="1 month" />
-<title>Talks - Andreas Damianou</title>
-<link href="default.css" rel="stylesheet" type="text/css" media="screen" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selected Talks — Andreas Damianou</title>
+<meta name="description" content="Selected talks and presentations by Andreas Damianou, grouped by topic.">
+<style>
+  :root {
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --rule: rgba(0, 0, 0, 0.12);
+    --accent: #b04a1a;
+    --bg: #fdfcfa;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                 "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  main {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 4.5rem 1.75rem 6rem;
+  }
+  a {
+    color: var(--text);
+    text-decoration: underline;
+    text-decoration-color: var(--rule);
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+    transition: color 0.15s ease, text-decoration-color 0.15s ease;
+  }
+  a:hover {
+    color: var(--accent);
+    text-decoration-color: var(--accent);
+  }
+  h1 {
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin: 0 0 0.5rem;
+    letter-spacing: -0.015em;
+  }
+  .back {
+    color: var(--muted);
+    font-size: 0.95rem;
+    display: block;
+  }
+  .intro {
+    margin: 2rem 0 0.5rem;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  h2 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 3rem 0 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  .topic-group {
+    border-left: 2px solid var(--rule);
+    padding-left: 1.25rem;
+    margin-top: 0.25rem;
+  }
+  .talk {
+    margin-bottom: 0.85rem;
+  }
+  .talk-title {
+    font-style: italic;
+    font-weight: 500;
+  }
+  .talk-venue {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin-top: 0.1rem;
+  }
+  .talk-venue a {
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  .talk-venue a:hover {
+    color: var(--accent);
+  }
+  .talk-also {
+    color: var(--muted);
+    font-size: 0.9rem;
+    font-style: italic;
+    margin-top: 0.25rem;
+    margin-bottom: 0.85rem;
+  }
+  .section-note {
+    color: var(--muted);
+    font-size: 0.95rem;
+    font-style: italic;
+    margin-bottom: 0.75rem;
+  }
+  /* ============================================================
+     TOGGLE RESOURCE LINKS (Slides, Video, Notebook, Web)
 
-<script type="text/javascript">
+     To HIDE all resource links:  add class="hide-resources" to <body>
+     To SHOW all resource links:  remove the class from <body>
 
-  var _gaq = _gaq || [];
-  _gaq.push(['_setAccount', 'UA-21168606-1']);
-  _gaq.push(['_trackPageview']);
+     Example:
+       <body class="hide-resources">   = links hidden
+       <body>                           = links visible (default)
+     ============================================================ */
+  .hide-resources .resource { display: none; }
 
-  (function() {
-    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
-    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
-    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
-  })();
-
-</script>
+  @media (max-width: 540px) {
+    body { font-size: 16px; line-height: 1.6; }
+    main { padding: 2.75rem 1.25rem 4rem; }
+    h1 { font-size: 1.55rem; }
+  }
+</style>
+<script data-goatcounter="https://andreasdam.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
 </head>
-
 <body>
+<main>
+  <h1>Selected Talks</h1>
+  <a class="back" href="index.html">&larr; Andreas Damianou</a>
 
-<div id="header">
-  <div id="header_inner">
-		<h1><span>Andreas Damianou</span></h1> 
+  <p class="intro">
+    A selection of talks grouped by topic.
+    If you are interested in having me speak at your event, please
+    <a href="mailto:andreasd@spotify.com">get in touch</a>.
+  </p>
+
+  <h2>Personalization &amp; (Generative) AI at Scale</h2>
+  <div class="topic-group">
+    <div class="talk">
+      <div class="talk-title">&ldquo;Scaling Personalization: AI and Recommender Systems at Spotify&rdquo;</div>
+      <div class="talk-venue">University of Amsterdam, 2025.</div>
+    </div>
+    <div class="talk">
+      <div class="talk-title">&ldquo;Foundational Representation Learning for Personalization&rdquo;</div>
+      <div class="talk-venue">King&rsquo;s College London, 2025.</div>
+      <div class="talk-also">Also presented at Sant&rsquo;Anna School of Advanced Studies (Pisa) and University of Sheffield.</div>
+    </div>
   </div>
-</div>
 
-<div id="main">
+  <h2>Graph Learning for Recommendations</h2>
+  <div class="topic-group">
+    <div class="talk">
+      <div class="talk-title">&ldquo;Towards Graph Foundation Models for Personalization&rdquo;</div>
+      <div class="talk-venue">Edinburgh AI Society, 2024.</div>
+    </div>
+    <div class="talk">
+      <div class="talk-title">&ldquo;Podcast Recommendations and Search Query Suggestions using Graph Neural Networks at Spotify&rdquo;</div>
+      <div class="talk-venue">
+        Stanford Graph Learning Workshop, 2022.
+        <span class="resource"><a href="https://www.youtube.com/watch?v=79MRwEB5AhA&amp;list=PLqYw1C4YGfr0byz1XMD95YMDR-so4qy1e&amp;index=7">Video</a></span>
+      </div>
+      <div class="talk-also">Also presented at Pinterest.</div>
+    </div>
+  </div>
 
- <div id="lcol">
-	<br /> 		
-		<div id="menu">
-			<ul>
-				<li><a href="index.html">Home<span></span></a></li>
-				<li><a href="publications.html">Publications<span></span></a></li>
-				<li><a href="software.html">Code/Material<span></span></a></li>
-                <li><a href="talks.html">Talks<span></span></a></li>
-			</ul>
-		</div> 		
-	  <div id="menu_end"></div>
-	  </div>
-	<div id="rcol">
-		<div id="rcontent">
-		<br>
-		<h3>Selected talks</h3>
-		<!-- <h5><i><span class="notbold">(<b>Conference/workshop</b> talks indicated with &nbsp; <img src="images/bullet_red.png"> &nbsp;  Rest are <b>invited</b> talks. )</span></i></h5> -->
+  <h2>Deep Gaussian Processes</h2>
+  <div class="topic-group">
+    <div class="talk">
+      <div class="talk-title">&ldquo;Deep Gaussian Processes &mdash; Test of Time Award&rdquo;</div>
+      <div class="talk-venue">
+        AISTATS, 2023.
+        <span class="resource"><a href="talks/Damianou_DGP_test_of_time_2023.pdf">Slides</a></span>
+      </div>
+    </div>
+    <div class="talk">
+      <div class="talk-title">&ldquo;Variational Inference in Deep Gaussian Processes&rdquo;</div>
+      <div class="talk-venue">
+        Keynote, NIPS Workshop on Approximate Bayesian Inference, 2017.
+        <span class="resource"><a href="talks/Damianou_NIPS17.pdf">Slides</a></span>
+      </div>
+    </div>
+    <div class="talk-also">Also presented at Harvard University, Microsoft Research, University of Cambridge, Imperial College London, Brown University, Alan Turing Institute, University of Manchester, and others.</div>
+  </div>
 
-	<ul>
-	<h5><span class="nobold"><li style="margin-left:50px"> Invited talks.</li></span><h5>
-	<h5><span class="nobold"><li class="bullet_red" style="margin-left:50px"> Conference/workshop talks.</li></span><h5>
-	<h5><span class="nobold"><li class="bullet_green" style="margin-left:50px"> Other.</li></span><h5>
-	</ul>
-	<br><hr><br>
+  <h2>Uncertainty &amp; Probabilistic Deep Learning</h2>
+  <div class="topic-group">
+    <div class="talk">
+      <div class="talk-title">&ldquo;The Role of Uncertainty in Machine Learning&rdquo;</div>
+      <div class="talk-venue">
+        Cambridge Science Accelerator, 2021.
+        <span class="resource"><a href="talks/Damianou_Uncertainty_Cambridge_2021.pdf">Slides</a> &middot; <a href="https://mlatcl.github.io/mlaccelerate/talk/andreasdamianou/">Web</a></span>
+      </div>
+    </div>
+    <div class="talk">
+      <div class="talk-title">&ldquo;Deep Learning in the Function Space&rdquo;</div>
+      <div class="talk-venue">
+        NeurIPS Nairobi Meetup, 2020.
+        <span class="resource"><a href="talks/Damianou_NeurIPS_Nairobi_2020.pdf">Slides</a> &middot; <a href="https://youtu.be/um73FhxAjBs">Video</a></span>
+      </div>
+    </div>
+    <div class="talk-also">Also presented at Deep Learning Summit (London), University of Warwick, and University of Bristol.</div>
+  </div>
 
-	<style>
-	.navlist li.bullet_red
-	{
-	padding-left: 15px;
-	background-image: url(images/bullet_red.png);
-	background-repeat: no-repeat;
-	background-position: 0 .4em;
-	}
-	</style>	
-	<style>
-	.navlist li.bullet_green
-	{
-	padding-left: 15px;
-	background-image: url(images/bullet_green.png);
-	background-repeat: no-repeat;
-	background-position: 0 .4em;
-	}
-	</style>	
-	<!--<ul title="Talks" class="navlist">-->
-	<ul title="Talks">
-			<li><a name=""></a><b><i>"Scaling Personalization: AI and Recommender Systems at Spotify."</i></b>
-				<br>Seminar at the University of Amsterdam, October. 2025 
-			</li>
-			<br>
-			<li><a name=""></a><b><i>"Foundational representation learning for Personalization."</i></b>
-				<br>Kings College London, May. 2025 
-			</li>
-			<br>
-			<li><a name=""></a><b><i>"Foundational representation learning for Personalization."</i></b>
-				<br>Seminar at Sant'Anna School of Advanced Studies, Pisa, April. 2025 
-			</li>
-			<br>
-			<li><a name=""></a><b><i>"Foundational representation learning for Personalization."</i></b>
-				<br>University of Sheffield, March. 2025 
-			</li>
-			<br>
-			<li>
-			<a name=""></a>
-			<b><i>"Towards graph foundation models for personalization."</i></b>
-			<br>
-				Edinburgh's AI Society, June. 2024 
-			</li>
-			<br>
-			<li>
-			<a name=""></a>
-			<b><i>"Introduction to Large Language Models and Prompt Engineering."</i></b>
-			     <br>
-				Data Scienc Africa, Nyeri, Kenya (Remote), May. 2024 
-			</li>
-			<br>
-			<li>
-			<a name=""></a>
-			<b><i>"Graph learning and graph neural networks."</i></b>
-			     <br>
-				DSAIL Nyeri, Keya (Remote), Apr. 2024 
-			</li>
-			<br>
-			<li>
-			<a name="test_of_time_2023"></a>
-			<b><i>"Deep Gaussian Processes - Test of Time Award."</i></b>
-			     <br>
-				AISTATS, Valencia, Apr. 2023 
-				[<a href="http://adamian.github.io/talks/Damianou_DGP_test_of_time_2023.pdf">Slides</a>]
-			</li>
-			<br>
-			<li>
-			<a name="talk_pinterest_2022"></a>
-			<b><i>"Podcast Recommendations and Search Query suggestions using Graph neural networks at Spotify."</i></b>
-			     <br>
-				Pinterest, Dec. 2022
-			</li>
-			<br>
-			<li>
-			<a name="talk_Zindi_panel"></a>
-			<b><i>"Kickstart Your Career in Data - Panel."</i></b>
-			     <br>
-				Zindi.africa &amp; Pan African Women Empowerment Network, Oct. 2022 
-			</li>
-			<br>
-			<li>
-			<a name="talk_Stanford_2022"></a>
-			<b><i>"Podcast Recommendations and Search Query suggestions using Graph neural networks at Spotify."</i></b>
-			     <br>
-				Stanford Graph Learning Workshop, Stanford University, Sep. 2022.  
-				[<a href="https://www.youtube.com/watch?v=79MRwEB5AhA&list=PLqYw1C4YGfr0byz1XMD95YMDR-so4qy1e&index=7">Video</a>]
-			</li>
-			<br>
-			<li>
-			<a name="talk_ML_Data_Sapienza_2022"></a>
-			<b><i>"Working with Data in Industrial ML Applications."</i></b>
-			     <br>
-				Univ. of Sapienza, Rome, 27 and 28 April 2022 
-				[<a href="http://adamian.github.io/talks/2022_ML_Data_Sapienza.pdf">Slides</a>]
-			</li>
-			<br>
-			<li>
-			<a name="talk_CambridgeWinterSchool2021"></a>
-			<b><i>"The role of uncertainty in machine learning."</i></b>
-			     <br>
-				Cambridge Science Accelerator Winter School, 02/02/2021 
-				[<a href="https://mlatcl.github.io/mlaccelerate/talk/andreasdamianou/">Web</a>]
-				[<a href="http://adamian.github.io/talks/Damianou_Uncertainty_Cambridge_2021.pdf">Slides</a>]
-			</li>
-			<br>
-			<li>
-			<a name="talk_NeurIPS_Meetup_2020"></a>
-			<b><i>"Deep Learning in the Function space."</i></b>
-			     <br>
-				NeurIPS 2020 Nairobi Meetup, 10/12/2020 
-				[<a href="http://adamian.github.io/talks/Damianou_NeurIPS_Nairobi_2020.pdf">PDF</a>] 
-				[<a href="https://youtu.be/um73FhxAjBs">Video</a>] 
-			</li>
-			<br>
-			<li>
-			<a name="talk_DSA_2020"></a>
-			<b><i>"Deep Learning practical considerations."</i></b>
-			     <br>
-				Data Science Africa - Kampala (Virtual), 24/07/2020 
-				[<a href="http://adamian.github.io/talks/Damianou_DeepLearning-DSA2020.pdf">PDF</a>] 
-				[<a href="https://github.com/datsciafrica/presentations/blob/master/kampala2020/DSA2020-DeepLearningPractical.ipynb">Notebook</a>] 
-				[<a href="https://youtu.be/tBTzVR6hO08">Video</a>] 
-			</li>
-			<br>
-			<li>
-			<a name="talk_MSR_2020"></a>
-			<b><i>"Fast Computation with Linearized Neural Networks for Domain Adaptation."</i></b>
-			     <br>
-				Microsoft Research &amp; Univ. Cambridge Meetup, 28/02/2020 
-				[<a href="http://adamian.github.io/talks/Damianou_MS_LinearizedNN.pdf">PDF</a>] 
-			</li>
-			<br>
-			<li>
-			<a name="talk_Aalto_2019"></a>
-			<b><i>"From GP to deep learning and from deep learning to GP."</i></b>
-			     <br>
-				ATI/Aalto Workshop on Deep Structures, Helsinki, 19/12/2019 
-				[<a href="http://adamian.github.io/talks/Damianou_Aalto_DGP_NN_19.pdf">PDF</a>] 
-			</li>
-			<br>
-			<li>
-			<a name="talk_Manchester_2019"></a>
-			<b><i>"Deep and Multi-fidelity learning with Gaussian processes."</i></b>
-			     <br>
-				Advances in Data Science Seminar Series, Univ. of Manchester, 15/10/2019 
-				[<a href="http://adamian.github.io/talks/Damianou_Manchester_multifidelity19.pdf">PDF</a>] [<a href="http://adamian.github.io/talks/Damianou_GP_tutorial.html">GP tutorial</a>]
-			</li>
-			<br>
-			<li>
-			<a name="talk_Munich_2019"></a>
-			<b><i>"Deep and Multi-fidelity learning with Gaussian processes."</i></b>
-			     <br>
-				Uncertainty Propagation in Composite Models, Munich, 11/10/2019 
-			</li>
-			<br>
-			<li>
-			<a name="talk_ATI_2019"></a>
-			<b><i>"Deep and Multi-fidelity learning with Gaussian processes."</i></b>
-			     <br>
-				Alan Turing Institute workshop on Uncertainty Quantification, 06/08/2019 
-				[<a href="http://adamian.github.io/talks/Damianou_ATI_multifidelity19.pdf">PDF</a>]
-				<!-- [<a href="video: https://youtu.be/Y9SIpZGzeyA">Video</a>] -->
-			</li>
-			<br>
-			<li>
-			<a name="talk_Warwick_2019"></a>
-			<b><i>"Deep learning, probability and uncertainty."</i></b>
-			     <br>
-				Univ. of Warwick CS Colloquium, 06/06/2019 
-				[<a href="http://adamian.github.io/talks/Damianou_warwick_2019.pdf">PDF</a>]
-			</li>
-			<br>
-			<li>
-			<a name="talk_Leeds_2019"></a>
-			<b><i>"Introduction to deep transfer learning with Xfer."</i></b>
-			     <br>
-				University of Leeds, 08/03/2019 
-				[<a href="http://adamian.github.io/talks/Damianou_Leeds_xfer.pdf">PDF</a>] [<a href="https://adamian.github.io/talks/Damianou_DL_tutorial_19.ipynb">notebook</a>]
-			</li>
-			<br>
-			<li>
-			<a name="talk_MXnet_2019"></a>
-			<b><i>"Deep transfer learning with Xfer."</i></b>
-			     <br>
-				MXnet Deep Learning meetup, London, 06/03/2019 
-				[<a href="http://adamian.github.io/talks/Damianou_Mxnet_Xfer.pdf">PDF</a>] [<a href="https://adamian.github.io/talks/Damianou_DL_Xfer.ipynb">notebook</a>]
-			</li>
-			<br>
-			<li>
-			<a name="talk_RSS_2018"></a>
-			<b><i>"Introduction to deep learning."</i></b>
-			     <br>
-				Royal Statistical Society, London, 13/12/2018 
-				[<a href="http://adamian.github.io/talks/Damianou_deep_learning_rss_2018.pdf">PDF</a>] [<a href="https://nbviewer.jupyter.org/url/adamian.github.io/talks/Damianou_DL_tutorial_18.ipynb">notebook</a>]
-			</li>
-			<br>
-			<li class="bullet_green">
-			    [Blog post] <br>
-			     <b><i>"Xfer: an open-source library for neural network transfer learning."</i></b>
-				[<a href="https://medium.com/apache-mxnet/xfer-an-open-source-library-for-neural-network-transfer-learning-cd5eac4accf0">LINK</a>]
-			</li>
-			<br>
-			<li>
-			<b><i>"Inverse Reinforcement Learning with Deep Gaussian processes."</i></b>
-			     <br>
-				Prowler.io, 03/07/2018
-			</li>
-			<br>
-			<li>
-			<b><i>"Probabilistic and Bayesian deep learning."</i></b>
-			     <br>
-				Univ. of Sheffield, 19/03/2018
-			</li>
-			<br>
-			<li class="bullet_red">
+  <h2>Transfer Learning &amp; Meta-Learning</h2>
+  <div class="topic-group">
+    <div class="talk">
+      <div class="talk-title">&ldquo;Fast Computation with Linearized Neural Networks for Domain Adaptation&rdquo;</div>
+      <div class="talk-venue">
+        Microsoft Research / University of Cambridge, 2020.
+        <span class="resource"><a href="talks/Damianou_MS_LinearizedNN.pdf">Slides</a></span>
+      </div>
+    </div>
+    <div class="talk">
+      <div class="talk-title">&ldquo;Deep Transfer Learning with Xfer&rdquo;</div>
+      <div class="talk-venue">
+        University of Leeds, 2019.
+        <span class="resource"><a href="talks/Damianou_Leeds_xfer.pdf">Slides</a> &middot; <a href="talks/Damianou_DL_tutorial_19.ipynb">Notebook</a></span>
+      </div>
+    </div>
+  </div>
 
-			     <b><i>"Variational inference in Deep Gaussian processes."</i></b>
-			     <br>
-				Keynote at NIPS workshop on approximate Bayesian inference, Long Beach, USA, 08/12/2017
-				[<a href="http://adamian.github.io/talks/Damianou_NIPS17.pdf">PDF</a>]
-			</li>
-			<br>
-			<li>
-			     <b><i>"Probability &amp; uncertainty in deep learning."</i></b>
-			     <br>
-				Deep Learning summit, London, 21/09/2017
-				[<a href="http://adamian.github.io/talks/Damianou_DL_summit.pdf">PDF</a>]
-			</li>
-			<br>
-			<li>
-				<a name="talk_Arusha_2017"></a>
-			     <b><i>"Introduction to Deep Learning."</i></b>
-			     <br>
-				Data Science in Africa, Arusha, Tanzania, 19/06/2017
-				[<a href="http://www.datascienceafrica.org/dsa2017/assets/deep_learning_tutorial.pdf">PDF</a>] [<a href="https://nbviewer.jupyter.org/url/adamian.github.io/talks/Damianou_DL_tutorial_18.ipynb">notebook</a>] 
-			</li>
-			<br>
-			<li>
-			     <b><i>"Probabilistic and Bayesian deep learning."</i></b>
-			     <br>
-				University of Bristol, UK, 17/05/2017
-				<!-- [<a href="">PDF</a>] -->
-			</li>
-			<br>
-			<li>
-			     <b><i>"Variational constraints for training deep and recurrent Gaussian processes."</i></b>
-			     <br>
-				Harvard University, USA, 23/02/2016
-				<!-- [<a href="">PDF</a>] -->
-			</li>
-			<br>
-			<li>
-			     <b><i>"Representation and deep learning with Bayesian non-parametric models."</i></b>
-			     <br>
-				Microsoft Research MA, USA, 22/02/2016
-				<!-- [<a href="">PDF</a>] -->
-			</li>
-			<br>
-			<li>
-			     <b><i>"Latent variable and deep modeling with Gaussian processes; applications to system identification."</i></b>
-			     <br>
-				Brown University, USA, 17/02/2016
-				[<a href="http://adamian.github.io/talks/Damianou_16a_Brown.pdf">PDF</a>]
-			</li>
-			<br>
-			<li>
-			     <b><i>"Gaussian processes for data-driven modeling and uncertainty quantification: a hands-on tutorial."</i></b>
-			     <br>
-				Brown University, USA, 16/02/2016
-				[<a href="http://adamian.github.io/talks/Damianou_16b_Brown.pdf">PDF</a>] [<a href="http://nbviewer.jupyter.org/github/adamian/adamian.github.io/blob/master/talks/Brown2016.ipynb">Jupyter notebook</a>]
-			</li>
-			<br>
-			<li>
-			     <b><i>"System identification and control with (deep) Gaussian processes."</i></b>
-			     <br>
-				MIT, USA, 11/02/2016
-				[<a href="http://adamian.github.io/talks/Damianou_16_MIT.pdf">PDF</a>]
-			</li>
-			<br>
-			<li>
-			     <b><i>"Representation and deep learning with Bayesian non-parametric models"</i></b>
-			     <br>
-				Athens University of Economics and Business, Greece, 14/10/2015
-				[<a href="http://adamian.github.io/talks/Damianou_asoeeTalk15.pdf">PDF</a>]
-			</li>
-			<br>
-			<li>
-			     <b><i>"Bayesian latent variable modelling with GPs"</i></b>
-			     <br>
-				Gaussian Process Summer School, Sheffield, UK, 14/09/2015
-				[<a href="http://adamian.github.io/talks/Damianou_gpss_BayesianLVMs15.pdf">PDF</a>]
- 				[<a href="https://youtu.be/H9FTGBW4o2g?t=44m15s">Video</a>] 
-			</li>
-			<br>
-			<li class="bullet_red">
-			    <b><i>"A top-down approach for a synthetic autobiographical memory system"</i></b>
-			    <br>
-			    4th International Conference on Biomimetic and Biohybrid Systems (Living Machines), Barcelona, 31/07/2015
-			    [<a href="http://adamian.github.io/talks/Damianou_LivMachines15.pdf">PDF</a>]
-			</li>
-			<br>
-			<li>
-			     <b><i>"Deep Gaussian Processes and Variational Propagation of Uncertainty"</i></b>
-			     <br>
-				Department of Engineering, University of Cambridge, UK, 29/06/2015
-				[<a href="http://adamian.github.io/talks/Damianou_Cambridge16.pdf">PDF</a>] 
-			</li>
-			<br>
-			<li>
-				 <a name="talk_IBM_2015"></a>
-			     <b><i>"Probabilistic Models for Learning Data Representations"</i></b>
-			     <br>
-				IBM Research, Nairobi, Kenya, 23/06/2015
-				[<a href="http://adamian.github.io/talks/Damianou_probModelsIBM15.pdf">PDF</a>] 
-			</li>
-			<br>
-			<li>
-				<a name="talk_Nyeri_2015"></a>
-			     <b><i>"Dimensionality Reduction and Latent Variable Modelling"</i></b>
-			     <br>
-				<a href="http://gpss.cc/dss15/">Data Science School</a> and <a href="http://gpss.cc/dsa15/">Data Science Workshop in Africa</a>, Nyeri, Kenya, 17/06/2015
-				[<a href="http://adamian.github.io/talks/Damianou_dimRedKenya15.pdf">PDF</a>]
-				<!-- [<a href="">Video</a>]  -->
-			</li>
-			<br>
-			<li>
-			     <b><i>"Deep non-parametric learning with Gaussian processes"</i></b>
-			     <br>
-				School of Computing Science, Glasgow, Scotland, 10/06/2015
-				[<a href="http://adamian.github.io/talks/Damianou_deepGPGlasgow15.pdf">PDF</a>] 
-			</li>
-			<br>
-			<li>
-			     <b><i>"Deep probabilistic modelling with deep GPs"</i></b>
-			     <br>
-				<a href="http://ml.dcs.shef.ac.uk/DeepWorkshop/">First Workshop on Deep Probabilistic Models</a>, Sheffield, 02/10/2014
-				[<a href="http://adamian.github.io/talks/Damianou_DeepProbModels14.pdf">PDF</a>] 
-			</li>
-			<br>
-			<li>
-			      <b><i>"Feature representations with Deep Gaussian processes"</i></b>
-			      <br>
-			       <a href="http://ml.dcs.shef.ac.uk/gpss/gpfe14/">Feature Extraction with Gaussian Processes Workshop</a>, Sheffield, 18/09/2014
-			       [<a href="http://adamian.github.io/talks/gpss_deepGPs14.pdf">PDF</a>]
-            </li>
-			<br>
-			<li>
-	              <b><i>"Deep Gaussian processes"</i></b>
-	              <br>
-	              <a href="http://www.meetup.com/Deep-Learning-London/events/187693712/">Deep Learning meetup</a>, London, 24/06/2014.
-	              [<a href="http://adamian.github.io/talks/Damianou_DeepGPsMeetupLondon.pdf">PDF</a>]
-			      [<a href="https://skillsmatter.com/skillscasts/5379-deep-gaussian-processes">video</a>]
-            </li>
-            <br>
-            <li>
-                <b><i>"Deep Gaussian processes"</i></b>
-                <br>
-                Imperial College, London, 23/06/2014.
-			    [<a href="http://talks.ee.ic.ac.uk/talk/index/668">Link</a>]
-            </li>
-            <br>
-			<li>
-			      <b><i>"Modeling and consolidating complex data with Gaussian process models"</i></b>
-			      <br>
-			      ICS-FORTH, Heraklion, Greece, 10/06/2014.
-			      [<a href="http://adamian.github.io/talks/GPModelling_FORTH_2014.pdf">PDF</a>]
-			</li>
-			<br>
+  <h2>Teaching &amp; Outreach</h2>
+  <div class="topic-group">
+    <p class="section-note">Founding member of <a href="http://www.datascienceafrica.org">Data Science Africa</a>.</p>
+    <div class="talk">
+      <div class="talk-title">&ldquo;Introduction to Large Language Models and Prompt Engineering&rdquo;</div>
+      <div class="talk-venue">Data Science Africa, Kenya, 2024.</div>
+    </div>
+    <div class="talk">
+      <div class="talk-title">&ldquo;Introduction to Deep Learning&rdquo;</div>
+      <div class="talk-venue">
+        Royal Statistical Society, London, 2018.
+        <span class="resource"><a href="talks/Damianou_deep_learning_rss_2018.pdf">Slides</a> &middot; <a href="https://nbviewer.jupyter.org/url/adamian.github.io/talks/Damianou_DL_tutorial_18.ipynb">Notebook</a></span>
+      </div>
+      <div class="talk-also">
+        Also presented at Data Science Africa &mdash; Tanzania (2017) and Kampala (2020).
+        <span class="resource"><a href="https://youtu.be/tBTzVR6hO08">Video (Kampala)</a></span>
+      </div>
+    </div>
+    <div class="talk">
+      <div class="talk-title">&ldquo;Bayesian Latent Variable Modelling with Gaussian Processes&rdquo;</div>
+      <div class="talk-venue">
+        Gaussian Process Summer School, Sheffield, 2015.
+        <span class="resource"><a href="talks/Damianou_gpss_BayesianLVMs15.pdf">Slides</a> &middot; <a href="https://youtu.be/H9FTGBW4o2g?t=44m15s">Video</a></span>
+      </div>
+    </div>
+  </div>
 
-            <li>
-                    <b><i> "Deep Gaussian processes."</i></b>
-                    <br>
-                    University of Washington, USA, 28/01/2013.
-            </li>
-            <br>
-
-            <li>
-                    <b><i> "Modeling complex data with deep Gaussian processes."</i></b>
-                    <br>
-                    Microsoft Research, Redmond, USA, 23/01/2013.
-            </li>
-            <br>
-
-            <li>
-                    <b><i> "Modeling dynamical and multi-modal computer vision data via non-linear probabilistic dimensionality reduction."</i></b>
-                    <br>
-                    University of Surrey, UK, 14/06/2012.
-                    [<a href="http://adamian.github.io/talks/talkSurrey2012.pdf">PDF<span></span></a>]
-            </li>
-            <br>
-
-            <li>
-                    <b><i> "Tutorial on Gaussian Processes and the Gaussian Process Latent Variable Model (& discussion on the GPLVM tech. report by Prof. N. Lawrence, ’06)."</i></b>
-                    <br>
-                    University of Surrey, UK, 13/06/2012.
-                    [<a href="http://adamian.github.io/talks/tutorialGP_GPLVM_Surrey2012.pdf">PDF<span></span></a>]
-            </li>
-            <br>
-
-            <li>
-                	<b><i> "Variational Gaussian process latent variable models for high dimensional image data."</i></b>
-                    <br>
-                    The Rank Prize Machine Learning and Vision Symposium, Cumbria, UK, 2012 
-                    [<a href="http://adamian.github.io/talks/talkRankPrize.pdf">PDF<span></span></a>]
-            </li>
-            <br>
-
-
-            <li>
-                	<b><i> "Non-linear probabilistic dimensionality reduction for dynamical and multi-modal vision datasets."</i></b>
-                    <br>
-                    The School of Computer Science and Communication, KTH, Stockholm, Sweden, 2012.
-                    [<a href="http://adamian.github.io/talks/KTHtalk.pdf">PDF<span></span></a>]
-            </li>
-            <br>
-            <li class="bullet_red">
-                	<b><i> "Manifold Relevance Determination."</i></b>
-                    <br>
-                   ICML 2012.
-                   [<a href="http://adamian.github.io/talks/Damianou_MRDtalkICML.pdf">PDF<span></span></a>]
-                   [<a href="http://techtalks.tv/talks/manifold-relevance-determination/57331/">Video<span></span></a>]
-            </li>
-		</ul>
-
-
-		<!--
-                <br>
-                <h3>Other selected talks </h3>
-                <ul title="Other talks">
-                        <li>
-                            	<b><i> "Manifold Relevance Determination."</i></b>
-                                <br>
-                               ICML 2012.
-                               [<a href="http://staffwww.dcs.shef.ac.uk/people/A.Damianou/talksAndPosters/Damianou_MRDtalkICML.pdf">PDF<span></span></a>]
-                               [<a href="http://techtalks.tv/talks/manifold-relevance-determination/57331/">Video<span></span></a>]
-                        </li>
-                        <br>
-                </ul>
-		-->
-
-
-		<br>	
-		<br>
-		<br>
-</p>
-
-			<p>&nbsp;</p>
-			<p>&nbsp;</p>
-			<p>&nbsp;</p>
-			<p>&nbsp;</p>
-			<p>&nbsp;</p>
-		<font size="1", color="999999"><i>&#42;Thanks to J. Hensman &amp; N. Fusi for lending me their nice latex templates!</i></font>
-
-
-	  </div>
-	</div>
-
- </div>
-
-<div id="footer">
-	&copy; 2011.  All rights reserved. Design by <a href="http://www.nodethirtythree.com/">NodeThirtyThree</a> + <a href="http://www.freecsstemplates.org/">Free CSS Templates</a>.</div>
-
+</main>
 </body>
 </html>

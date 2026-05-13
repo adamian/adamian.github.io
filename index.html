@@ -1,132 +1,200 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<!--
-
-Design by Free CSS Templates
-http://www.freecsstemplates.org
-Released for free under a Creative Commons Attribution 2.5 License
-
-Name       : Curiously Green
-Version    : 1.0
-Released   : 20080425
-
--->
-<html xmlns="http://www.w3.org/1999/xhtml">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta http-equiv="content-type" content="text/html; charset=utf-8" />
-<meta name="description" content="Personal homepage of Andreas Damianou." />
-<meta name="keywords" content="Andreas, Damianou, Amazon, Sheffield, Machine Learning, Lawrence" />
-<meta name="revisit-after" content="1 month" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Andreas Damianou</title>
-<link href="default.css" rel="stylesheet" type="text/css" media="screen" />
-
-<script type="text/javascript">
-
-  var _gaq = _gaq || [];
-  _gaq.push(['_setAccount', 'UA-21168606-1']);
-  _gaq.push(['_trackPageview']);
-
-  (function() {
-    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
-    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
-    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
-  })();
-
-</script>
+<meta name="description" content="Personal homepage of Andreas Damianou.">
+<meta name="keywords" content="Andreas, Damianou, Spotify, Machine Learning, Representation Learning, GenAI">
+<style>
+  :root {
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --rule: rgba(0, 0, 0, 0.12);
+    --accent: #b04a1a;
+    --bg: #fdfcfa;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                 "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  main {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 4.5rem 1.75rem 6rem;
+  }
+  .header {
+    display: flex;
+    align-items: center;
+    gap: 1.75rem;
+    margin-bottom: 2.75rem;
+  }
+  .header img {
+    width: 112px;
+    height: 112px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 10%;
+    flex-shrink: 0;
+  }
+  h1 {
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin: 0;
+    letter-spacing: -0.015em;
+  }
+  .tagline {
+    color: var(--muted);
+    font-size: 1rem;
+    margin-top: 0.35rem;
+  }
+  p {
+    margin: 0 0 1.25rem;
+  }
+  em {
+    font-style: italic;
+  }
+  a {
+    color: var(--text);
+    text-decoration: underline;
+    text-decoration-color: var(--rule);
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+    transition: color 0.15s ease, text-decoration-color 0.15s ease;
+  }
+  a:hover {
+    color: var(--accent);
+    text-decoration-color: var(--accent);
+  }
+  h2 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 3rem 0 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  .aside {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin-top: -0.75rem;
+  }
+  .aside a {
+    color: var(--muted);
+  }
+  .aside a:hover {
+    color: var(--accent);
+  }
+  .links {
+    margin-top: 0.6rem;
+    font-size: 0.95rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 0.55rem;
+    row-gap: 0.2rem;
+  }
+  .links .sep {
+    color: var(--muted);
+  }
+  @media (max-width: 540px) {
+    body { font-size: 16px; line-height: 1.6; }
+    main { padding: 2.75rem 1.25rem 4rem; }
+    .header {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 1.1rem;
+      margin-bottom: 2.25rem;
+    }
+    .header img { width: 96px; height: 96px; }
+    h1 { font-size: 1.55rem; }
+  }
+</style>
+<script data-goatcounter="https://andreasdam.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
 </head>
-
 <body>
+<main>
+  <header class="header">
+    <img src="andreas.jpg" alt="Andreas Damianou">
+    <div>
+      <h1>Andreas Damianou</h1>
+      <div class="tagline">Senior Research Manager &middot; Spotify</div>
+      <div class="links">
+        <a href="mailto:andreasd@spotify.com">andreasd@spotify.com</a>
+        <span class="sep">&middot;</span>
+        <a href="https://www.linkedin.com/in/damianouandreas/">LinkedIn</a>
+        <span class="sep">&middot;</span>
+        <a href="https://github.com/adamian">GitHub</a>
+        <span class="sep">&middot;</span>
+        <a href="https://bsky.app/profile/andreasdam.bsky.social">BlueSky</a>
+      </div>
+    </div>
+  </header>
 
-<div id="header">
-  <div id="header_inner">
-		<h1><span>Andreas</span> Damianou</h1>
-  </div>
+  <p>
+    I am a <em>senior research manager and lab lead</em> at
+    <a href="https://research.spotify.com">Spotify</a>, based in the UK,
+    working in machine learning and information retrieval. My lab drives
+    application-driven research on representation learning at scale, including
+    LLMs, GenAI and Agentic AI to advance search and recommender systems. In
+    the recent past, I also led efforts around
+    <a href="https://www.youtube.com/watch?v=79MRwEB5AhA&amp;list=PLqYw1C4YGfr0byz1XMD95YMDR-so4qy1e&amp;index=7">graph-based recommendations</a>
+    and their intersection with LLMs. All these efforts have delivered impact
+    at scale, with solutions deployed to 500M+ users, powering new product
+    launches (e.g. Audiobooks) and generating multi-million-dollar cost
+    savings.
+  </p>
 
-</div>
+  <p>
+    Before joining Spotify I was at Amazon, working on products in core ML,
+    supply chain optimization and Alexa shopping. Prior to that I had
+    co-founded Inferentia, a start-up that was eventually acqui-hired by
+    Amazon.
+  </p>
 
-<div id="main">
+  <p>
+    I also worked as a research associate in machine learning and
+    <a href="https://www.sheffield.ac.uk/sheffieldrobotics">social robotics</a>
+    at Sheffield, and before that I pursued my
+    <a href="http://etheses.whiterose.ac.uk/9968/">PhD degree</a> working with
+    prof. <a href="https://inverseprobability.com">Neil Lawrence</a>. Deep
+    Gaussian processes, which was a core topic introduced as part of my
+    thesis, earned the
+    <a href="http://aistats.org/aistats2023/awards.html">Test of Time Award</a>
+    at AISTATS as <em>&ldquo;a paper from 10 years ago that has had a
+    prominent impact in the field&rdquo;</em>.
+  </p>
 
+  <h2>Publications &amp; Writing</h2>
+  <p>
+    Research publications:
+    <a href="https://scholar.google.co.uk/citations?user=aAnMlmUAAAAJ&amp;hl=en">Google Scholar</a>.
+  </p>
+  <p class="aside">
+    Some of my writings on
+    <a href="https://research.atspotify.com/?s=andreas+damianou">Spotify Research</a>
+    and
+    <a href="https://www.amazon.science/author/andreas-damianou">Amazon Science</a>.
+  </p>
 
-  <div id="lcol">
-	<!-- <img src="images/profilePic.jpg" alt="andreas" width="128" height="155" /><br /> -->
-	     <img src="images/andreas-4.jpg" alt="andreas" width="118" height="" /><br />
-		<div id="menu">
-			<ul>
-				<li><a href="index.html">Home<span></span></a></li>
-				<li><a href="publications.html">Publications<span></span></a></li>
-				<li><a href="software.html">Code/Material<span></span></a></li>
-				<li><a href="talks.html">Talks<span></span></a></li>
-			</ul>
-		</div> 
-		
-	 <div id="menu_end"></div>
-  </div>
+  <h2>Selected Talks</h2>
+  <p>
+    Selected topics and past presentations:
+    <a href="talks.html">Talks</a>.
+  </p>
 
-<!-- <?php include("sideBar.html"); ?>  -->
-
-	<div id="rcol">
-		<div id="rcontent">
-		<h3>Welcome to my personal homepage</h3>
-		<br>
-			I am a <i><b>senior research manager and lab lead</b></i> at <a href="https://research.spotify.com">Spotify</a> based in UK, working in machine learning and information retrieval. My lab drives application-driven research on representation learning at scale, including LLMs, GenAI and Agentic AI to advance search and recommender systems. In the recent past, I also led efforts around <a href="https://www.youtube.com/watch?v=79MRwEB5AhA&list=PLqYw1C4YGfr0byz1XMD95YMDR-so4qy1e&index=7">graph-based recommendations</a> and their intersection with LLMs. All these efforts have delivered impact at scale, with solutions deployed to 500M+ users, powering new product launches (e.g. Audiobooks) and generating multi-million-dollar cost savings.<br><br>
-
-			Before joining Spotify I was at Amazon, working on products in core ML, supply chain optimization and Alexa shopping. Prior to that I had co-founded Inferentia, a start-up that was eventually acqui-hired by Amazon. 
-
-			I also worked as a research associate in machine learning and <a href="https://www.sheffield.ac.uk/sheffieldrobotics">social robotics</a> at Sheffield, and before that I pursued my  <a href="http://etheses.whiterose.ac.uk/9968/">PhD degree</a> working with prof. <a href="https://inverseprobability.com">Neil Lawrence</a>. Deep Gaussian processes, which was a core topic introduced as part of my thesis, earned the <a href="http://aistats.org/aistats2023/awards.html">Test of Time Award</a> at AISTATS as <i>"a paper from 10 years ago that has had a prominent impact in the field"</i>. 
-
-			<br><br>
-
-
-			<br><br>
-
-
-			<h3>Contact</h3>
-				<br />
-				<b>Email:</b> <i>andreasd</i> [a] spotify [dot] com <br>
-				<b>BlueSky:</b> <a href="">@andreasdam.bsky.social</a> <br>
-				<b><a href="https://scholar.google.co.uk/citations?user=aAnMlmUAAAAJ&hl=en">Google Scholar</a></b><br>
-				<b><a href="https://www.linkedin.com/in/damianouandreas/">LinkedIn</a></b>
-
-
-			    <!-- <img src="images/elmm.png" alt="lastname[at]amazon[dot]com" width="231" height="15" /> -->
-			</p>
-			
-			<br>
-			<p>
-			<h3>News</h3>
-			<div style="font-size:12px;width:650px;height:180px;line-height:1em;overflow:scroll;padding:5px;background-color:#FAFFFD;color:#714D03;border:0px double #DEBB07;">
-			<ul>
-				<li><i>2025:</i> Delivering a series of seminars on foundational representation learning for personalization and scalable solutions deployed across Spotify. 
-				</li>
-				<br>
-				<li><i>June 2024:</i> At Data Science Africa (remotely) teaching LLMs and prompt engineering!
-				</li>
-				<br>
-				<li><i>May 2024:</i> At Singapore presenting our two papers at the Web Conference! 
-				</li>
-				<br>
-				<li><i>Aug. 2023:</i> Our paper "Graph Learning for Exploratory Query Suggestions in an Instant Search System" was accepted at CIKM industry track. 
-				</li>
-				<br>
-				<li><i>Apr. 2023:</i> Honoured to have received the <a href="http://aistats.org/aistats2023/awards.html">Test of Time Award</a> at AISTATS 2023 together with Prof. Neil Lawrence! We'll give a 1h talk about Deep GPs!
-				</li>
-			</ul>
-			
-			</div>
-			</p>
-			
-
-			<p>&nbsp;</p>
-			<p>&nbsp;</p>
-			<p>&nbsp;</p>
-			<p>&nbsp;</p>
-			<p>&nbsp;</p>
-	  </div>
-	</div>
-
-</div>
-
-<div id="footer">
-	&copy; 2016.  All rights reserved. Design by <a href="http://www.nodethirtythree.com/">NodeThirtyThree</a> + <a href="http://www.freecsstemplates.org/">Free CSS Templates</a>.</div>
-
+</main>
 </body>
 </html>
